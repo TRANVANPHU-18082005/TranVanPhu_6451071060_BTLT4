@@ -1,0 +1,20 @@
+# Chặn các file cấu hình của VS Code và Android Studio ở thư mục gốc
+.idea/
+.vscode/
+*.iml
+
+# Chặn rác trong TỪNG bài tập con (bai1/build, bai2/build,...)
+**/build/
+**/.dart_tool/
+**/.flutter-plugins
+**/.flutter-plugins-dependencies
+**/generated_plugin_registrant.dart
+
+# Chặn các file log và hệ điều hành
+*.log
+.DS_Store
+**/Thumbs.db
+
+# Chặn file cấu hình cá nhân của Android/iOS trong từng bài
+**/android/local.properties
+**/ios/.generated/
